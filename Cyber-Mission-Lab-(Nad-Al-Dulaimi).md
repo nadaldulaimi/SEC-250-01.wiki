@@ -60,7 +60,7 @@ Deliverable 4: Respond to each of the following questions.
 
 What investigative strategies helped locate the threat?
 
-
+"You can leave that piece blank." - LaKysha 
 
 Did you rely on pattern recognition, source analysis, or another method?
 
