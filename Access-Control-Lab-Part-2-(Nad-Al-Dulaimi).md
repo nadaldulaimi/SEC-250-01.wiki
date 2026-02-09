@@ -23,3 +23,41 @@ From an Outbound perspective, this would let your apps leave the outside intrane
 Deliverable 2: Take a screenshot showing your custom firewall rules list
 
 <img width="872" height="182" alt="Screenshot 2026-02-05 134543" src="https://github.com/user-attachments/assets/50cdbd30-65a9-4cca-a481-d5abf27cf67f" />
+
+Deliverable 3: Failed Screenshot, RDP
+
+<img width="1275" height="937" alt="Screenshot 2026-02-08 160955" src="https://github.com/user-attachments/assets/fb8bd2bb-356e-4448-8418-8033e07bbd0a" />
+
+Deliverable 4: Failed Ping.
+
+<img width="456" height="144" alt="image" src="https://github.com/user-attachments/assets/372a7eb8-0faa-4996-be17-b91d8cd58ad7" />
+
+Deliverable 5: Table Sheet:
+
+<img width="1013" height="336" alt="Screenshot 2026-02-08 201407" src="https://github.com/user-attachments/assets/5b615f5f-c784-4655-83ea-9457b0ac6179" />
+
+
+
+Deliverable 6: 
+
+What activity shows up in IIS logs but NOT in Event Viewer?
+
+Attempts to retrieve the web server.
+
+What activity shows up in Event Viewer but NOT in IIS logs?
+
+The login attempts.
+
+Which neighbor's blocked web attempts appear in your logs? Why?
+
+Neighbor 2, Aiden, because they did not have access to the webpage.
+
+If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
+
+It could indicate a DOS attack from a single device or multiple devices.
+
+How many failed login attempts before you'd investigate?
+
+I would say at least 3 attempts, before I investigate.
+
+
