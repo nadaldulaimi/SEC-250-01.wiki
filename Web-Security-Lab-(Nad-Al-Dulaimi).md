@@ -34,3 +34,15 @@ Step 2:
 Step 3: 
 <img width="1259" height="682" alt="Screenshot 2026-02-12 134316" src="https://github.com/user-attachments/assets/6fa01df0-22d1-41d5-95f8-01aa44070288" />
 
+Challenge 4: Stored XSS via AJAX
+
+Step 1: 
+<img width="262" height="61" alt="Screenshot 2026-02-15 202139" src="https://github.com/user-attachments/assets/404ea199-2904-44d5-8ff0-d713c0c9cb90" />
+
+Step 2:
+<img width="1013" height="470" alt="Screenshot 2026-02-15 202228" src="https://github.com/user-attachments/assets/ace3402f-6426-4eec-ac09-2e880ae3cb31" />
+
+Step 3: 
+<img width="1278" height="471" alt="Screenshot 2026-02-15 202308" src="https://github.com/user-attachments/assets/e320b846-48e3-4d2c-b299-6d504ade415c" />
+
+Challenge 5: 
