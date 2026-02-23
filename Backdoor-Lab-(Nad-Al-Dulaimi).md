@@ -42,3 +42,39 @@ Deliverable 11: Reflection Questions
 Explain, in your own words, how the nc -lvp 8001 listener and nc X.X.X.X 8001 client produced an interactive shell. Which side is executing the shell process in each variant?
 
 
+The interactive shell was produced by redirecting a shell's standard input and output through a network socket created by the Netcat (nc). If I were to target a host, it would be (nc -lvp 8001 -e /bin/bash). For a command client, (nc [the target's IP] 8001. 
+
+What is the difference in behavior between nc -lvp 8001 and nc -lvp 8001 -e /bin/bash? Why does the -e option change the attacker's capabilities?
+
+In simple context, the "nc -lvp 8001" is essentially the listener, which just displays text. The "nc -lvp 8001 -e /bin/bash" is the backdoor, which means I am able to execute any command I desire. This is a No Bueno!!!
+
+Why does sending plain text (e.g., echo “password is 1337” > FakeEvidenceHere.txt) demonstrate persistence of command execution, and where is that file stored?
+
+Running the(echo "password" > file.txt) proves persistence because it changes the target's hard drive. The file itself will be stored on the target's machine.
+
+How might an attacker escalate from this simple shell to long-term control? List at least three techniques (e.g., persistence mechanisms, privilege escalation, scheduling tasks).
+
+* Persistance
+
+* Privalge Escalation, getting root
+
+* Adding a new user or SSH key. This means the attacker no longer needs to run netcat.
+
+Examine the ausearch output from your bash-from-nc rule. What specific information does the audit log capture about the bash execution? Identify at least 4 key fields (e.g., timestamp, user, process ID, parent process) and explain why each would be valuable to a security analyst.
+
+* Timestamp (msg=audit): This is the "when." It records the exact date and time the shell was opened, allowing securirty analysts to create a timeline of the attack.
+
+* Process Title (proctitle): This is the "what." It shows the full command (nc -lvp 8001 -e /bin/bash), proving a backdoor was intentionally created.
+
+* Event ID (19259, or any number): This is the "link." This unique nuber connects this specific log to other related activities, like file edits or network gaps, across the entire system.
+
+* User ID (auid/uid): This is the "who." It identifies which user account was used to run the command, helps determine if the attacker has reached a "root" status. 
+
+Your audit rule captured the bash execution on port 8001. If an attacker used port 443 instead (HTTPS), would your current rules still detect the activity? Why or why not? How might you modify your audit rules to be more flexible?
+
+No, my current rules would not detect the activity. This is because the command "grep 8001" is specifaclly looking for the number "8001." Port 443 is used for standard web traffic, which makes it blend in with normal activity and bypasses rules looking for port 8001. 
+
+If I were to make my rules more flexible (I'm not):
+
+* I would create a rule that triggers whenever "/bin/bash" is launched by "nc."
+* I would also track all network activity (boring) from untrusted user IDs rather than a specifc port numbers.
