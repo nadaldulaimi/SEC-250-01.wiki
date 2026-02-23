@@ -37,6 +37,8 @@ Deliverable 10:
 
 <img width="1333" height="2000" alt="Untitled design" src="https://github.com/user-attachments/assets/1f6093e9-734b-4349-bff5-2af23ecc8c8c" />
 
-Deliverable 11:
+Deliverable 11: Reflection Questions
+
+Explain, in your own words, how the nc -lvp 8001 listener and nc X.X.X.X 8001 client produced an interactive shell. Which side is executing the shell process in each variant?
 
 
