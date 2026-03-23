@@ -1,5 +1,3 @@
-Disclaimer: This was done before the changes were done by LaK
-
 ## Deliverable 1: Take a screenshot of both renamed TAP adapters similar to the one below
 
 <img width="1029" height="834" alt="image" src="https://github.com/user-attachments/assets/0d3d51b6-a667-4e9c-8018-0c150590a951" />
