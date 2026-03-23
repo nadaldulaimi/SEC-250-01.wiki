@@ -1,0 +1,17 @@
+Disclaimer: This was done before the changes were done by LaK
+
+## Deliverable 1: Take a screenshot of both renamed TAP adapters similar to the one below
+
+<img width="1029" height="834" alt="image" src="https://github.com/user-attachments/assets/0d3d51b6-a667-4e9c-8018-0c150590a951" />
+
+## Deliverable 2: Take a screenshot of the identical keys in both the server's notepad and the client’s notepad.
+
+The top one is mine (Nad) and the bottom one is Ben's (S).
+
+<img width="1333" height="2000" alt="Untitled design" src="https://github.com/user-attachments/assets/348e3c11-f88e-42d2-a93b-59c57725a0a2" />
+
+## Deliverable 3: Screenshots of both the server and the client VPN config files
+
+<img width="1333" height="2000" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/bf455766-1261-4d20-9ce6-aae22a0c5daf" />
+
+## Deliverable 4: Screenshots of both VPN’s Ethernet adapter names, IPv4 addresses, subnet mask & gateway from the CLI
