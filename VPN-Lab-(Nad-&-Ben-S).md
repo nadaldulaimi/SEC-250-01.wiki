@@ -13,3 +13,4 @@ The top one is mine (Nad) and the bottom one is Ben's (S).
 <img width="1333" height="2000" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/bf455766-1261-4d20-9ce6-aae22a0c5daf" />
 
 ## Deliverable 4: Screenshots of both VPN’s Ethernet adapter names, IPv4 addresses, subnet mask & gateway from the CLI
+
