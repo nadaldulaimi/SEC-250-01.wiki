@@ -22,13 +22,13 @@ The top one is mine (Nad) and the bottom one is Ben's (S).
 
 ## Deliverable 6: Using the logs from the locations above, answer the following questions, provide screenshot evidence from the logs for each question.
 
-# What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP.
+### What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP.
 
-# Search for the phrase “Initialization Sequence Completed”. What does this show about the tunnel state?
+### Search for the phrase “Initialization Sequence Completed”. What does this show about the tunnel state?
 
-# Find the bytes sent and received when the client and server pinged each other.
+### Find the bytes sent and received when the client and server pinged each other.
 
-# Disconnect the VPN. Find the log entries from the disconnection. What is the last log entry before the process exits?
+### Disconnect the VPN. Find the log entries from the disconnection. What is the last log entry before the process exits?
 
-# On one of the machines, create another key and change the config file to use that key. What error message appears in the log when you use the wrong key? Where in the handshake does the authentication fail?
+### On one of the machines, create another key and change the config file to use that key. What error message appears in the log when you use the wrong key? Where in the handshake does the authentication fail?
 
