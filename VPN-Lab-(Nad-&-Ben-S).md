@@ -14,3 +14,7 @@ The top one is mine (Nad) and the bottom one is Ben's (S).
 
 ## Deliverable 4: Screenshots of both VPN’s Ethernet adapter names, IPv4 addresses, subnet mask & gateway from the CLI
 
+<img width="1002" height="572" alt="image" src="https://github.com/user-attachments/assets/9beacb42-d252-485f-b630-5e413f6a44c5" />
+
+
+## Deliverable 5: Screenshots of both successful pings of each other’s VPN IPs via the command window CLI.
