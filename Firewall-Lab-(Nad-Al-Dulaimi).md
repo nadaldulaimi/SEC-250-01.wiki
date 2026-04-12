@@ -36,7 +36,7 @@
 
 ## Deliverable 10: Troubleshoot and reflect. If the connection does not work, explain why. Think about what the firewall currently knows about port 8888. Describe what change you made to fix it, and explain why that fix was necessary.
 
-Unfortuantly, the connection did not work for some reason, I tried changing the port number, 80 to 8888, yet still no luck. Kind of odd honestly. 
+### Unfortuantly, the connection did not work for some reason, I tried changing the port number, 80 to 8888, yet still no luck. Kind of odd honestly. 
 
 ## Deliverable 11: Find the entry for the successful connection in your Windows Firewall Logs.
 
