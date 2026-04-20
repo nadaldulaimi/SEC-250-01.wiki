@@ -13,7 +13,7 @@
 ## Deliverable 6: Take a screenshot of the attempted attack.
 <img width="967" height="134" alt="image" src="https://github.com/user-attachments/assets/eea6e45f-e9ad-4ab9-a11b-576508f34d4a" />
 
-## Deliveable 7: Take a screenshot of both searches.
+## Deliverable 7: Take a screenshot of both searches.
 <img width="923" height="122" alt="image" src="https://github.com/user-attachments/assets/0cde5952-03f4-4aaf-8f21-584757b66685" />
 <img width="1273" height="1029" alt="image" src="https://github.com/user-attachments/assets/8cdc27cd-c042-40e2-819e-52a1173976aa" />
 
@@ -30,12 +30,15 @@
 
 ### What is the difference between a WAF and a traditional firewall? What layer of the network model does each operate at?
 
+A WAF, or Web Application Firewall, operates at Layer 7 (Application) and inspects the actual content of both HTTP/HTTPS requests, such as headers, URLs, and POST data, to detect any malicious web-specific attacks. A traditional firewall operates at Layer 3 (Network) and filters traffic based on IP addresses, ports, and protocols.
+
 ### ModSecurity uses signature-based detection. What are the limitations to this approach? What kind of attacks might slip through?
+
+Signature-based detection can only catch attacks it already has rules for. This means if you were to create a new rule, zero-day attacks will not occur. Hackers can also evade it by slightly changing their payloads to avoid matching known patterns. If the attacks were to slip through, they can be novel exploit techniques, heavy payloads, slow attacks, and logical flaws that don't look malicious on their own. Like Stuxnet for example (not used in this lab).
 
 ### How does what you saw in the modsec_audit.log compare to what you’ve seen in previous labs?
 
-
-
+In the Firewall Lab, I was able to see attacks succeed or go unlogged. In the modsec_audit.log, I can see that it actively detected and blocked many types of attacks, such as JavaScript (Image 1), the credential file (image 2), and AWS credentials (image 3). Good news is, it returned a 403 forbidden requests.
 
 
 
